@@ -1,8 +1,8 @@
 # The Router's Alibi
 
-[![make.fun](https://make.fun/badge/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![make.fun](https://make.fun/badge/repo/korepsii1/routers-alibi)](https://github.com/korepsii1/routers-alibi)
-[![make.fun](https://make.fun/badge/entry/korepsii1/routers-alibi)](https://github.com/korepsii1/routers-alibi)
+[![make.fun · u-adzinsyariif-the-router-s-alibi-28df300e](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/korepsii1/routers-alibi/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/korepsii1/routers-alibi/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
 ## The entry
 
